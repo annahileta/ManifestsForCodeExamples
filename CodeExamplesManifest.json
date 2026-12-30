@@ -2151,6 +2151,82 @@
       ]
     },
     {
+  "Name": "DocGen",
+  "Groups": [
+    {
+      "Name": "Document generation",
+      "Examples": [
+        {
+          "ExampleNumber": 1,
+          "ExampleName": "Generate and convert a document from a Document Template",
+          "ExampleDescription": "Generates a document from a published Document Template and converts it to PDF, DOCX or HTML.",
+          "LinksToAPIMethod": [
+            {
+              "Path": "https://developers.docusign.com/docs/esign-rest-api/reference/envelopes/envelopes/",
+              "PathName": "Envelopes:generateAndConvert"
+            }
+          ],
+          "Forms": [
+            {
+              "Inputs": [
+                {
+                  "InputName": "Document Template ID",
+                  "InputPlaceholder": "Template ID from the template's Details panel"
+                },
+                {
+                  "InputName": "Template syntax"
+                },
+                {
+                  "InputName": "Output format"
+                },
+                {
+                  "InputName": "Template data (JSON)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ExampleNumber": 2,
+          "ExampleName": "Generate a document from a Document Template and send it for signature",
+          "ExampleDescription": "Generates a document from a published Document Template and sends it for signature in a single request.",
+          "LinksToAPIMethod": [
+            {
+              "Path": "https://developers.docusign.com/docs/esign-rest-api/reference/envelopes/envelopes/",
+              "PathName": "Envelopes:generateAndSend"
+            }
+          ],
+          "Forms": [
+            {
+              "Inputs": [
+                {
+                  "InputName": "Document Template ID",
+                  "InputPlaceholder": "Template ID from the template's Details panel"
+                },
+                {
+                  "InputName": "Template syntax"
+                },
+                {
+                  "InputName": "Template data (JSON)"
+                },
+                {
+                  "InputName": "Signer email",
+                  "InputPlaceholder": "Signer email"
+                },
+                {
+                  "InputName": "Signer name",
+                  "InputPlaceholder": "Signer name"
+                }
+              ]
+            }
+          ],
+          "ResultsPageText": "The document was generated and sent. Envelope ID {0}."
+        }
+      ]
+    }
+  ]
+},
+    {
       "Name": "Rooms",
       "Groups": [
         {
