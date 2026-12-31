@@ -2151,10 +2151,10 @@
       ]
     },
     {
-  "Name": "DocGen",
+  "Name": "AgreementPreparation",
   "Groups": [
     {
-      "Name": "Document generation",
+      "Name": "Agreement Preparation API",
       "Examples": [
         {
           "ExampleNumber": 1,
@@ -2172,9 +2172,6 @@
                 {
                   "InputName": "Document Template ID",
                   "InputPlaceholder": "Template ID from the template's Details panel"
-                },
-                {
-                  "InputName": "Template syntax"
                 },
                 {
                   "InputName": "Output format"
@@ -2202,9 +2199,6 @@
                 {
                   "InputName": "Document Template ID",
                   "InputPlaceholder": "Template ID from the template's Details panel"
-                },
-                {
-                  "InputName": "Template syntax"
                 },
                 {
                   "InputName": "Template data (JSON)"
